@@ -6,6 +6,7 @@ Our work focuses on translating fundamental research into innovative solutions f
 * Combating antimicrobial resistance (AMR) through rapid detection and advanced chemometrics.
 * Label-free chemical analysis of deep-sea corals using techniques like Raman spectroscopy.
 * Developing advanced imaging technologies for bone and tissue analysis and other biomedical applications.
+
 This organization hosts the group's open-source projects, code for data analysis, and scripts related to our research.
 
 [![Using Light to Transform Medicine | University of Southampton](https://img.youtube.com/vi/NmtESLWc654/maxresdefault.jpg)](https://www.youtube.com/watch?v=NmtESLWc654)
